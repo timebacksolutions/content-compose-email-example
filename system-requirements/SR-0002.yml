@@ -1,0 +1,12 @@
+uid: SR-0002
+type: system_requirement
+status: approved
+title: Give the email a specific subject line
+text: 'The email has a subject line that says what it is about and that action is
+  needed, for example "Your rent account is in arrears — please pay by 1 August", so the
+  tenant can tell from the inbox that it matters.'
+links:
+- target: UR-0001
+  type: implements
+- target: "medium:SR-0007"
+  type: satisfies

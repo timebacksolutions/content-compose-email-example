@@ -1,0 +1,19 @@
+uid: INT-0001
+type: intent
+status: approved
+title: A tenant can read and act on a rent-arrears email
+text: 'The council emails a tenant who has fallen into rent arrears, telling them how
+  much is owed and how to pay or get help. A tenant must be able to understand it on
+  first reading, the email must follow the council''s British-English house style, it
+  must read in the council''s formal register, it must do its job of instructing the
+  tenant, and it must be pitched at a lay reader with no housing-finance knowledge.
+  Because it is sent as an email rather than posted or published on the web, it must also
+  be shaped for the email channel — earn the open with a clear subject line, lead with
+  the point for a preview-pane skim, frame itself with a greeting and a sign-off but no
+  postal address block, offer one clear call to action as a link, and still read with
+  images turned off. Being readable, being correctly styled, being in the right register,
+  serving the right purpose, being pitched at the right reader and being shaped for the
+  channel are independent goals, so the email adopts a readability standard, a conventions
+  standard, a tone standard, a purpose standard, an audience standard and a medium
+  standard.'
+normative: false

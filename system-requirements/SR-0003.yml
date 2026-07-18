@@ -1,0 +1,17 @@
+uid: SR-0003
+type: system_requirement
+status: approved
+title: Open with a greeting and close with a formal sign-off
+text: 'The email opens with a greeting and closes with a sign-off and the sender''s name
+  and role, and carries no postal address block. That a greeting and sign-off exist is an
+  email-channel decision; that they read "Dear Ms Okafor" and "Yours sincerely" rather
+  than a casual greeting and close is a formal-register decision.'
+links:
+- target: UR-0001
+  type: implements
+- target: "medium:SR-0008"
+  type: satisfies
+- target: "tone:SR-0003"
+  type: satisfies
+- target: "tone:SR-0011"
+  type: satisfies

@@ -1,0 +1,11 @@
+uid: SR-0008
+type: system_requirement
+status: approved
+title: Do not put the pay action in an image or button alone
+text: 'The pay link works as text and gives the payment telephone number in words too, so
+  the tenant can still act if images are blocked and the button does not load.'
+links:
+- target: UR-0001
+  type: implements
+- target: "medium:SR-0006"
+  type: satisfies

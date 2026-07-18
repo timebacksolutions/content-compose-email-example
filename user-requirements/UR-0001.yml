@@ -1,0 +1,10 @@
+uid: UR-0001
+type: user_requirement
+status: approved
+title: Send a rent-arrears email a tenant can read and act on
+text: 'Send an email that a tenant can skim in their inbox, understand and use to pay
+  what they owe or get help in time, written to the council house style and shaped for
+  email.'
+links:
+- target: INT-0001
+  type: derives_from

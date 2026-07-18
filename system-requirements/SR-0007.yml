@@ -1,0 +1,13 @@
+uid: SR-0007
+type: system_requirement
+status: approved
+title: Offer one clear way to pay as a text link
+text: 'The email gives one obvious next step — pay online — as a descriptive text link,
+  rather than several competing links, and states the pay-by date alongside it.'
+links:
+- target: UR-0001
+  type: implements
+- target: "medium:SR-0005"
+  type: satisfies
+- target: "purpose:SR-0005"
+  type: satisfies

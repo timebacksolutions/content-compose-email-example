@@ -1,0 +1,14 @@
+uid: SR-0011
+type: system_requirement
+status: approved
+title: Make sure the email renders with images off and across clients
+text: 'The email still makes complete sense with images blocked, and keeps its
+  formatting simple enough to render the same way across email clients — no reliance on
+  loaded images, and no layout an inbox cannot show.'
+links:
+- target: UR-0001
+  type: implements
+- target: "medium:SR-0009"
+  type: satisfies
+- target: "medium:SR-0010"
+  type: satisfies
