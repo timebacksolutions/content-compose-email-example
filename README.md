@@ -1,7 +1,7 @@
 # content-compose-email-example
 
 A worked example of a **composed content project** built with
-[throughline-compose](https://github.com/timebacksolutions/throughline-compose), and the
+[throughline-compose](https://github.com/rhodium-org/throughline-compose), and the
 third point in the *medium-swap trio* alongside
 [content-compose-example](https://github.com/timebacksolutions/content-compose-example)
 (a web page) and
@@ -14,12 +14,12 @@ the **email**.
 
 | Namespace | Source | Axis | Same as the web page & letter? |
 |---|---|---|---|
-| `plain` | [throughline-plain-language](https://github.com/timebacksolutions/throughline-plain-language) `@v2026-07` | readability | ✅ identical |
-| `conventions` | [throughline-conventions-uk](https://github.com/timebacksolutions/throughline-conventions-uk) `@v2026-07` | British-English conventions | ✅ identical |
-| `tone` | [throughline-tone-formal](https://github.com/timebacksolutions/throughline-tone-formal) `@v2026-07` | register (formal) | ✅ identical |
-| `purpose` | [throughline-purpose-instruct](https://github.com/timebacksolutions/throughline-purpose-instruct) `@v2026-07` | purpose (instruct) | ✅ identical |
-| `audience` | [throughline-audience-general](https://github.com/timebacksolutions/throughline-audience-general) `@v2026-07` | audience (general reader) | ✅ identical |
-| `medium` | [throughline-medium-email](https://github.com/timebacksolutions/throughline-medium-email) `@v2026-07` | medium (**email**) | ❌ **web / letter → email** |
+| `plain` | [throughline-plain-language](https://github.com/rhodium-org/throughline-plain-language) `@v2026-07` | readability | ✅ identical |
+| `conventions` | [throughline-conventions-uk](https://github.com/rhodium-org/throughline-conventions-uk) `@v2026-07` | British-English conventions | ✅ identical |
+| `tone` | [throughline-tone-formal](https://github.com/rhodium-org/throughline-tone-formal) `@v2026-07` | register (formal) | ✅ identical |
+| `purpose` | [throughline-purpose-instruct](https://github.com/rhodium-org/throughline-purpose-instruct) `@v2026-07` | purpose (instruct) | ✅ identical |
+| `audience` | [throughline-audience-general](https://github.com/rhodium-org/throughline-audience-general) `@v2026-07` | audience (general reader) | ✅ identical |
+| `medium` | [throughline-medium-email](https://github.com/rhodium-org/throughline-medium-email) `@v2026-07` | medium (**email**) | ❌ **web / letter → email** |
 
 ## Email sits between the web page and the letter
 
