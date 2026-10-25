@@ -1,6 +1,6 @@
 [project]
 name = "Rent-arrears email (content-compose example)"
-format_version = 3
+format_version = 4
 
 # The third point in the medium-swap trio. content-compose-example is a rent-statement
 # help *web page*; content-compose-letter-example is a posted rent-arrears *letter*; this
